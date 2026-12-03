@@ -2,7 +2,7 @@
 // @name         安徽财经大学教务系统美化+自动评估
 // @namespace    https://github.com/kssku
 // @description  一键多开评估+自动填表提交+快捷面板+6套配色/透明度/模糊度调节+背景位置自定义+横屏动漫背景+打赏按钮+默认头像+恢复默认
-// @version      5.0
+// @version      5.0.1
 // @match        *://*.aufe.edu.cn/*
 // @run-at       document-idle
 // @grant        GM.xmlHttpRequest
