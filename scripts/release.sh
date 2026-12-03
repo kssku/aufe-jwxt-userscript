@@ -39,7 +39,9 @@ if [[ "$BRANCH" != "main" ]]; then
 fi
 
 DRAFT=false
-[[ "${1:-}" == "--draft" ]] && DRAFT=true
+if [[ "${1:-}" == "--draft" ]]; then
+  DRAFT=true
+fi
 
 echo "→ 发布 $TAG  ($SCRIPT)"
 
